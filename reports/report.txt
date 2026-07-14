@@ -1,0 +1,41 @@
+Student Data Analysis Report
+===========================
+
+Overview
+--------
+This report summarizes a student performance dataset containing 2000 records and 17 columns.
+The data was cleaned to handle missing values and ensure numeric fields were suitable for analysis and chart generation.
+
+Data Quality
+------------
+- Missing values were found in the following columns: id, geography_score.
+- The dataset includes student demographic, behavioral, and academic performance information.
+
+Key Findings
+------------
+- Gender distribution: {'Male': 1000, 'Female': 1000}
+- Average weekly study hours: 8.58
+- Average absence days: 3.67
+- Top career aspirations: {'Software Engineer': 200, 'Data Scientist': 180, 'Doctor': 160, 'Teacher': 150, 'Architect': 140}
+
+Average Subject Scores
+----------------------
+- Math: 83.45
+- History: 80.89
+- Physics: 81.27
+- Chemistry: 82.11
+- Biology: 80.56
+- English: 81.27
+- Geography: 80.90
+
+Charts Produced
+---------------
+- Gender distribution pie chart
+- Average weekly study hours by gender bar chart
+- Weekly study hours histogram
+- Study hours versus absence days scatter plot
+- Top 10 career aspirations bar chart
+
+Conclusion
+----------
+The dataset shows a strong academic profile overall, with students spending a meaningful amount of time studying each week. The generated charts and summary statistics provide a clear overview of the student population and their academic patterns.
